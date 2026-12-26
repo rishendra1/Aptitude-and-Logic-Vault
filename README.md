@@ -1,4 +1,4 @@
-# Aptitude and Logic Vault (Version 5)
+# Aptitude and Logic Vault
 
 A **first-principles, visual-first, folder-per-topic knowledge base** covering Mental Math, Number Systems, Quantitative Aptitude, Data Interpretation, Deductive Logic, and Timed Exam Playbooks. Built in pure Markdown with zero HTML dependencies so every folder renders immediately on GitHub, Obsidian, VS Code, and mobile apps.
 
